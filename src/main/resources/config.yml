@@ -1,0 +1,19 @@
+# SolarDiscord - Desenvolvido por saki
+# Use este arquivo para configurar as credenciais e o comportamento do plugin.
+
+bot-token: "TOKEN_AQUI"
+
+logs:
+  webhook-url: "URL_DO_WEBHOOK_AQUI"
+
+cargos-cores:
+  admin: "#FF0000"
+  moderador+: "#4B0082"
+  moderador: "#800080"
+  trial: "#DA70D6"
+  helper: "#0000FF"
+  midia+: "#008B8B"
+  midia: "#00FFFF"
+  betinha: "#00008B"
+  sol+: "#FFFF00"
+  default: "#FFFFFF"

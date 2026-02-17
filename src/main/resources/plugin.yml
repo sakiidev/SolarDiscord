@@ -1,0 +1,8 @@
+name: SolarDiscord
+version: 1.0
+main: me.saki.solardiscord.SolarDiscord
+api-version: 1.20
+author: saki
+commands:
+  vincular:
+    description: Comando para gerar código de vínculo com o Discord.

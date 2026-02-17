@@ -1,0 +1,26 @@
+# Compiled files
+*.class
+target/
+*.log
+*.gz
+*.jar
+!.gitkeep
+
+# IDE files
+.settings/
+.project
+.classpath
+*.iml
+.idea/
+*.ipr
+*.iws
+.DS_Store
+
+# Maven
+log/
+test-output/
+
+# Backup files
+*.bak
+*.orig
+*~
